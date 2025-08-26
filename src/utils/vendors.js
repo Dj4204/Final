@@ -1,0 +1,23 @@
+// src/utils/vendors.js
+export const vendors = [
+  { id: 1, title: 'Purohit Jii', icon: require('../../assets/images/pandit7.png') },
+  { id: 2, title: 'Puja Saamagri', icon: require('../../assets/images/pujawala.png') },
+  { id: 3, title: 'Halwai', icon: require('../../assets/images/halwai13.jpg') },
+  { id: 4, title: 'Tent', icon: require('../../assets/images/tent15.jpg') },
+  { id: 5, title: 'Photographer', icon: require('../../assets/images/photography16.jpg') },
+  { id: 6, title: 'Jweller', icon: require('../../assets/images/jweller4.jpg') },
+  { id: 7, title: 'DJ', icon: require('../../assets/images/dj2.png') },
+  { id: 8, title: 'Aarkestra', icon: require('../../assets/images/aarkestra2.png') },
+  { id: 9, title: 'Makeup', icon: require('../../assets/images/makeup1.jpg') },
+  { id: 10, title: 'Mehndi', icon: require('../../assets/images/mehndi.png') },
+  { id: 11, title: 'Waiter', icon: require('../../assets/images/waiter.png') },
+  { id: 12, title: 'WaterSupplier', icon: require('../../assets/images/watersupplier.png') },
+  { id: 13, title: 'Furniture', icon: require('../../assets/images/furniture2.png') },
+  { id: 14, title: 'Nimantran Patra', icon: require('../../assets/images/card2.png') },
+  { id: 15, title: 'Car Booking', icon: require('../../assets/images/car13.jpg') },
+  { id: 16, title: 'Ghoori Waala', icon: require('../../assets/images/ghoriwala.png') },
+  { id: 17, title: 'Meat', icon: require('../../assets/images/meatwala.png') },
+  { id: 18, title: 'Maach', icon: require('../../assets/images/maachwala.png') },
+  { id: 19, title: 'Upahar', icon: require('../../assets/images/gift.png') },
+  { id: 20, title: 'Patakha', icon: require('../../assets/images/fatakaa.png') },
+];

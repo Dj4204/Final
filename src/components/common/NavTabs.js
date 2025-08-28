@@ -6,7 +6,7 @@ import { Ionicons } from "@expo/vector-icons";
 const tabs = [
   { name: 'Geet', icon: 'musical-notes', screen: "Geet" },
   { name: 'Panchang', icon: 'calendar', screen: "Panchang" },
-  { name: 'Plan My Bhoj', icon: 'calculator', screen: "PlanMyBhoj" },
+  { name: 'Plan My Bhoj', icon: 'calculator', screen: "EventDetails" },
 ];
 
 export default function NavTabs({ navigation }) {

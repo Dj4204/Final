@@ -26,6 +26,13 @@ import UserDashboardScreen from "../screens/user/UserDashboardScreen";
 // import VendorDetailScreen from "../screens/user/VendorDetailScreen";
 // import VendorListScreen from "../screens/user/VendorListScreen";
 
+// 📌 New User Flow Screens (Plan My Bhoj form flow)
+import EventDetailsScreen from "../screens/user/EventDetailsScreen";
+import PreferencesScreen from "../screens/user/PreferencesScreen";
+import ServicesSelectionScreen from "../screens/user/ServicesSelectionScreen";
+import ContactDetailsScreen from "../screens/user/ContactDetailsScreen";
+import ReviewSubmitScreen from "../screens/user/ReviewSubmitScreen";
+
 // Vendor Screens
 // import VendorForm from "../screens/vendor/VendorForm";
 // import VendorDashboard from "../screens/vendor/VendorDashboard";
@@ -44,8 +51,7 @@ export default function AuthNavigator() {
       <Stack.Screen name="Register" component={RegisterScreen} />
       <Stack.Screen name="Login" component={LoginScreen} />
       <Stack.Screen name="CustomerCare" component={CustomerCareScreen} />
-      {/* <Stack.Screen name="Offline" component={OfflineScreen} />  */}
-
+      {/* <Stack.Screen name="Offline" component={OfflineScreen} /> */}
 
       {/* User */}
       <Stack.Screen name="UserDashboard" component={UserDashboardScreen} />
@@ -59,6 +65,13 @@ export default function AuthNavigator() {
       <Stack.Screen name="Profile" component={ProfileScreen} />
       <Stack.Screen name="VendorDetail" component={VendorDetailScreen} />
       <Stack.Screen name="VendorList" component={VendorListScreen} />  */}
+
+      {/* 📌 New Plan My Bhoj Flow */}
+      <Stack.Screen name="EventDetails" component={EventDetailsScreen} />
+      <Stack.Screen name="PreferencesScreen" component={PreferencesScreen} />
+      <Stack.Screen name="ServicesSelectionScreen" component={ServicesSelectionScreen} />
+      <Stack.Screen name="ContactDetailsScreen" component={ContactDetailsScreen} />
+      <Stack.Screen name="ReviewSubmitScreen" component={ReviewSubmitScreen} />
 
       {/* Vendor */}
       {/* <Stack.Screen name="VendorForm" component={VendorForm} /> */}
